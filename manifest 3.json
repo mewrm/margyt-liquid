@@ -1,0 +1,11 @@
+{
+  "id": "mewrm.liquid",
+  "name": "Liquid",
+  "name_ru": "Liquid",
+  "version": "1.0.0",
+  "author": "mewrm",
+  "description": "Moving colour instead of flat black: profile (with banner support), messages, search, comments, settings and the bars beside videos. 10 palettes, 8 motions, glass cards, tilt, battery saver.",
+  "description_ru": "Плывущие цвета вместо чёрного фона: профиль (с поддержкой баннера), сообщения, поиск, комментарии, настройки и бока у видео. 10 палитр, 8 движений, стеклянные карточки, наклон телефона, экономия заряда.",
+  "entry": "cat.mewrm.liquid.Liquid",
+  "min_api": 5
+}
