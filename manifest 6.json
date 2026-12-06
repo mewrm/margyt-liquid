@@ -1,0 +1,11 @@
+{
+  "id": "mewrm.liquid",
+  "name": "Liquid",
+  "name_ru": "Liquid",
+  "version": "1.1.1",
+  "author": "mewrm",
+  "description": "Moving colour instead of flat black: profile (banner fades smoothly into the background), messages, inbox, comments, search, settings and the bars beside videos. 16 palettes with dark themes, 8 motions, glass cards, tilt, battery saver, crash-safe mode with SafeNet.",
+  "description_ru": "Плывущие цвета вместо чёрного фона: профиль (баннер плавно переходит в фон), сообщения, входящие, комментарии, поиск, настройки и бока у видео. 16 палитр с тёмными темами, 8 движений, стеклянные карточки, наклон телефона, экономия заряда, безопасный режим после вылетов вместе с SafeNet.",
+  "entry": "cat.mewrm.liquid.Liquid",
+  "min_api": 5
+}
